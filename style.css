@@ -3,12 +3,19 @@
 
 :root {
   --dark: #202522;
-  --cream: #f4efe6;
-  --white: #fffdf9;
-  --orange: #bd6041;
-  --orange-light: #e7a17d;
-  --text: #343a35;
-  --muted: #85877f;
+  --cream: #F1F3EF;
+  --white: #FFFFFF;
+
+  /* NEW COLOR THEME */
+  --green: #174D35;
+  --green-light: #3B7958;
+  --green-soft: #E5EEE7;
+
+  --crimson: #A51F35;
+  --crimson-light: #D34A5D;
+
+  --text: #303832;
+  --muted: #777F78;
 }
 
 * {
@@ -32,6 +39,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
+  border-bottom: 3px solid var(--green);
 }
 
 .navbar {
@@ -57,13 +65,13 @@ header {
 }
 
 .brand h2 {
-  color: #fffdf9;
+  color: white;
   font-size: 19px;
   letter-spacing: 1px;
 }
 
 .brand p {
-  color: var(--orange-light);
+  color: var(--crimson-light);
   font-size: 10px;
   letter-spacing: 2px;
   margin-top: 5px;
@@ -76,7 +84,7 @@ nav {
 }
 
 nav a {
-  color: #e9e7df;
+  color: #E9EDE9;
   text-decoration: none;
   font-size: 13px;
   font-weight: 600;
@@ -84,7 +92,7 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--orange-light);
+  color: var(--crimson-light);
 }
 
 /* HERO */
@@ -105,7 +113,7 @@ nav a:hover {
 
 .gold-label,
 .section-heading span {
-  color: var(--orange);
+  color: var(--crimson);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 3px;
@@ -120,12 +128,12 @@ nav a:hover {
 }
 
 .hero h1 span {
-  color: var(--orange);
+  color: var(--green);
   font-style: italic;
 }
 
 .hero p {
-  color: #73766e;
+  color: #73766E;
   font-size: 15px;
   line-height: 2;
   margin-bottom: 30px;
@@ -141,14 +149,14 @@ nav a:hover {
   height: 350px;
   object-fit: cover;
   border-radius: 4px;
-  box-shadow: 20px 20px 0 #d9bba7;
+  box-shadow: 20px 20px 0 var(--green);
 }
 
 /* BUTTON */
 
 .gold-btn {
   display: inline-block;
-  background: var(--orange);
+  background: var(--crimson);
   color: white;
   text-decoration: none;
   border: none;
@@ -161,7 +169,7 @@ nav a:hover {
 }
 
 .gold-btn:hover {
-  background: var(--dark);
+  background: var(--green);
   transform: translateY(-3px);
 }
 
@@ -174,10 +182,11 @@ nav a:hover {
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   text-align: center;
+  border-top: 3px solid var(--crimson);
 }
 
 .features div {
-  color: var(--orange-light);
+  color: var(--green-light);
   font-size: 26px;
 }
 
@@ -216,14 +225,14 @@ nav a:hover {
 /* PRICE LIST */
 
 .prices {
-  background: #fffdf9;
+  background: var(--white);
 }
 
 .price-container {
   max-width: 780px;
   margin: auto;
   background: white;
-  border: 1px solid #e8ddd0;
+  border: 1px solid #DDE5DD;
   box-shadow: 0 15px 40px #20252210;
 }
 
@@ -233,7 +242,7 @@ nav a:hover {
   justify-content: space-between;
   align-items: center;
   padding: 20px 28px;
-  border-bottom: 1px solid #eee8df;
+  border-bottom: 1px solid #E8EDE8;
   font-size: 18px;
 }
 
@@ -243,29 +252,30 @@ nav a:hover {
   font-weight: 700;
   letter-spacing: 1px;
   font-size: 15px;
+  border-left: 5px solid var(--green);
 }
 
 .price-row strong {
-  color: var(--orange);
+  color: var(--crimson);
   font-size: 20px;
 }
 
 .price-row:hover {
-  background: #faf2eb;
+  background: var(--green-soft);
 }
 
 .price-row.featured {
-  background: #f8e9df;
+  background: #F8E8EB;
 }
 
 .price-row.featured strong {
-  color: #a3452c;
+  color: var(--crimson);
 }
 
 .price-note {
   padding: 20px;
   text-align: center;
-  background: var(--orange);
+  background: var(--green);
   color: white;
   font-weight: 700;
   letter-spacing: 1px;
@@ -274,7 +284,7 @@ nav a:hover {
 /* ORDER FORM */
 
 .order-section {
-  background: #eee7dc;
+  background: #E6EBE6;
 }
 
 .order-box {
@@ -283,7 +293,7 @@ nav a:hover {
   background: var(--white);
   padding: 38px;
   border-radius: 4px;
-  border-top: 4px solid var(--orange);
+  border-top: 4px solid var(--crimson);
   box-shadow: 0 15px 40px #20252212;
 }
 
@@ -299,8 +309,8 @@ form select,
 form textarea {
   width: 100%;
   padding: 15px;
-  border: 1px solid #ded9cf;
-  background: #faf9f5;
+  border: 1px solid #D5DED6;
+  background: #F7F9F6;
   font-family: inherit;
   font-size: 14px;
   color: var(--dark);
@@ -311,7 +321,7 @@ form textarea {
 form input:focus,
 form select:focus,
 form textarea:focus {
-  border-color: var(--orange);
+  border-color: var(--green);
 }
 
 form textarea {
@@ -327,11 +337,11 @@ form textarea {
   margin-top: 22px;
   background: var(--dark);
   color: white;
-  border-left: 4px solid var(--orange);
+  border-left: 4px solid var(--crimson);
 }
 
 .total-box strong {
-  color: var(--orange-light);
+  color: var(--green-light);
   font-size: 20px;
 }
 
@@ -339,7 +349,7 @@ form textarea {
   width: 100%;
   padding: 17px;
   margin-top: 22px;
-  background: var(--orange);
+  background: var(--crimson);
   color: white;
   border: none;
   font-weight: 800;
@@ -349,7 +359,7 @@ form textarea {
 }
 
 .order-btn:hover {
-  background: var(--dark);
+  background: var(--green);
 }
 
 /* MINI GAME */
@@ -366,6 +376,7 @@ form textarea {
   background: var(--dark);
   color: white;
   border-radius: 4px;
+  border-bottom: 4px solid var(--green);
 }
 
 .game-stats {
@@ -375,16 +386,16 @@ form textarea {
 }
 
 .game-stats b {
-  color: var(--orange-light);
+  color: var(--crimson-light);
 }
 
 .game-area {
   height: 230px;
-  background: #fffdf9;
+  background: #F1F3EF;
   margin: 25px 0;
   position: relative;
   overflow: hidden;
-  border: 2px solid var(--orange);
+  border: 2px solid var(--green);
 }
 
 .target {
@@ -407,7 +418,7 @@ form textarea {
 /* CONTACT */
 
 .contact-section {
-  background: #fffdf9;
+  background: var(--white);
   text-align: center;
 }
 
@@ -417,7 +428,7 @@ form textarea {
   padding: 40px;
   background: var(--dark);
   color: white;
-  border-bottom: 5px solid var(--orange);
+  border-bottom: 5px solid var(--crimson);
 }
 
 .contact-card h3 {
@@ -428,7 +439,7 @@ form textarea {
 
 .contact-card > a:not(.gold-btn) {
   display: block;
-  color: var(--orange-light);
+  color: var(--green-light);
   font-size: 24px;
   font-weight: 800;
   text-decoration: none;
@@ -443,16 +454,16 @@ form textarea {
 
 footer {
   padding: 40px 15px;
-  background: #171c19;
+  background: #171C19;
   text-align: center;
   color: white;
   line-height: 2;
-  border-top: 3px solid var(--orange);
+  border-top: 3px solid var(--green);
 }
 
 footer h2 {
   font-family: 'Playfair Display', serif;
-  color: var(--orange-light);
+  color: var(--crimson-light);
   letter-spacing: 2px;
 }
 
