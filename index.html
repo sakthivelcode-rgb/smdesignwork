@@ -4,222 +4,221 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SM DESIGN WORK | Photo Frames</title>
+  <meta name="description" content="SM Design Work - Photo frames, custom printing and photo gifts.">
+  <title>SM DESIGN WORK | Photo Frame Collection</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
   <div class="navbar">
-    <div class="brand">
+    <a href="#home" class="brand">
       <img src="logo.jpg" alt="SM Design Work Logo">
       <div>
         <h2>SM DESIGN WORK</h2>
         <p>PHOTO FRAMES • PRINT • DESIGN</p>
       </div>
-    </div>
+    </a>
 
     <nav>
       <a href="#home">Home</a>
-      <a href="#prices">Frame Prices</a>
-      <a href="#order">Order</a>
-      <a href="#game">Mini Game</a>
+      <a href="#frames">Our Frames</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<!-- HERO SECTION -->
+<main>
+
+<!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-content">
-    <span class="gold-label">WELCOME TO SM DESIGN WORK</span>
-
-    <h1>Capture Your Memories<br>
-      <span>Forever...</span>
-    </h1>
-
+    <span class="tag">SM DESIGN WORK COLLECTION</span>
+    <h1>Make Your Memories<br><span>Last Forever.</span></h1>
     <p>
-      Beautiful Photo Frames • High Quality Print •
-      Custom Design • Perfect Gift
+      Beautiful photo frames for your favourite memories.
+      Quality printing, attractive designs and affordable prices.
     </p>
-
-    <a href="#prices" class="gold-btn">VIEW FRAME PRICES</a>
+    <a href="#frames" class="main-btn">EXPLORE FRAME COLLECTION</a>
   </div>
 
-  <div class="hero-photo">
-    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800"
-         alt="Photo frame collection">
+  <div class="hero-image">
+    <img
+      src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=1000"
+      alt="Photo frames and wall decoration">
   </div>
 </section>
 
-<!-- FEATURES -->
-<section class="features">
-  <div>💎 <h3>Premium Quality</h3></div>
-  <div>🖨️ <h3>High Quality Print</h3></div>
-  <div>🎨 <h3>Custom Design</h3></div>
-  <div>🎁 <h3>Perfect Gift</h3></div>
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+  <div><span>🖼️</span><h3>Beautiful Frames</h3></div>
+  <div><span>🖨️</span><h3>Quality Printing</h3></div>
+  <div><span>🎨</span><h3>Custom Designs</h3></div>
+  <div><span>🎁</span><h3>Perfect Gifts</h3></div>
 </section>
 
-<!-- FRAME PRICE SECTION -->
-<section class="prices" id="prices">
-
-  <div class="section-heading">
-    <span>OUR PRICE LIST</span>
+<!-- FRAME COLLECTION -->
+<section class="frames-section" id="frames">
+  <div class="section-title">
+    <span>OUR COLLECTION</span>
     <h2>Photo Frame Sizes & Prices</h2>
-    <p>Choose your favourite size at the listed price.</p>
+    <p>Find the perfect size for your favourite photograph.</p>
   </div>
 
-  <div class="price-container">
-    <div class="price-header">
-      <span>FRAME SIZE</span>
-      <span>PRICE</span>
-    </div>
+  <div class="frame-grid">
 
-    <div class="price-row">
-      <span>6 × 4 Inch</span>
-      <strong>₹250</strong>
-    </div>
-
-    <div class="price-row">
-      <span>6 × 8 Inch</span>
-      <strong>₹350</strong>
-    </div>
-
-    <div class="price-row">
-      <span>10 × 8 Inch</span>
-      <strong>₹450</strong>
-    </div>
-
-    <div class="price-row">
-      <span>A4 Paper Size</span>
-      <strong>₹550</strong>
-    </div>
-
-    <div class="price-row">
-      <span>12 × 8 Inch</span>
-      <strong>₹550</strong>
-    </div>
-
-    <div class="price-row featured">
-      <span>12 × 15 Inch</span>
-      <strong>₹1,000</strong>
-    </div>
-
-    <div class="price-row featured">
-      <span>12 × 18 Inch</span>
-      <strong>₹1,100</strong>
-    </div>
-
-    <div class="price-note">
-      ✨ Custom Design Available
-    </div>
-  </div>
-</section>
-
-<!-- ORDER SECTION -->
-<section class="order-section" id="order">
-
-  <div class="section-heading">
-    <span>PLACE YOUR ORDER</span>
-    <h2>Order Your Photo Frame</h2>
-    <p>Fill in your details and order directly through WhatsApp.</p>
-  </div>
-
-  <div class="order-box">
-    <form id="orderForm">
-
-      <label>Customer Name</label>
-      <input type="text" id="customerName"
-             placeholder="Enter your name" required>
-
-      <label>Mobile Number</label>
-      <input type="tel" id="mobile"
-             placeholder="10 digit mobile number"
-             pattern="[0-9]{10}" required>
-
-      <label>Select Frame Size</label>
-      <select id="frameSize" required>
-        <option value="">Choose Frame Size</option>
-        <option value="6 x 4 Inch">6 × 4 Inch</option>
-        <option value="6 x 8 Inch">6 × 8 Inch</option>
-        <option value="10 x 8 Inch">10 × 8 Inch</option>
-        <option value="A4 Paper Size">A4 Paper Size</option>
-        <option value="12 x 8 Inch">12 × 8 Inch</option>
-        <option value="12 x 15 Inch">12 × 15 Inch</option>
-        <option value="12 x 18 Inch">12 × 18 Inch</option>
-      </select>
-
-      <label>Quantity</label>
-      <input type="number" id="quantity"
-             min="1" value="1" required>
-
-      <div class="total-box">
-        <span>Price Per Frame</span>
-        <strong id="unitPrice">₹0</strong>
-
-        <span>Total Amount</span>
-        <strong id="totalPrice">₹0</strong>
+    <article class="frame-card">
+      <div class="frame-image size-small">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700"
+             alt="Small photo frame example">
+        <span class="dimension">6 × 4 INCH</span>
       </div>
+      <div class="frame-info">
+        <h3>6 × 4 Inch Frame</h3>
+        <p>Perfect for small memories and table displays.</p>
+        <div class="price">₹250</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%206%20x%204%20inch%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
 
-      <label>Photo / Design Requirements</label>
-      <textarea id="details"
-                placeholder="Enter your requirements..."></textarea>
+    <article class="frame-card">
+      <div class="frame-image size-medium">
+        <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=700"
+             alt="6 by 8 photo frame example">
+        <span class="dimension">6 × 8 INCH</span>
+      </div>
+      <div class="frame-info">
+        <h3>6 × 8 Inch Frame</h3>
+        <p>A lovely size for personal photographs.</p>
+        <div class="price">₹350</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%206%20x%208%20inch%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
 
-      <button type="submit" class="order-btn">
-        ORDER THROUGH WHATSAPP
-      </button>
+    <article class="frame-card">
+      <div class="frame-image size-large">
+        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=700"
+             alt="10 by 8 photo frame example">
+        <span class="dimension">10 × 8 INCH</span>
+      </div>
+      <div class="frame-info">
+        <h3>10 × 8 Inch Frame</h3>
+        <p>Ideal for portraits and family photographs.</p>
+        <div class="price">₹450</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%2010%20x%208%20inch%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
 
-    </form>
+    <article class="frame-card">
+      <div class="frame-image size-a4">
+        <img src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?w=700"
+             alt="A4 photo frame example">
+        <span class="dimension">A4 SIZE</span>
+      </div>
+      <div class="frame-info">
+        <h3>A4 Paper Size</h3>
+        <p>A popular size for photo prints and wall frames.</p>
+        <div class="price">₹550</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%20A4%20photo%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
+
+    <article class="frame-card">
+      <div class="frame-image size-large">
+        <img src="https://images.unsplash.com/photo-1577083288073-40892c0860a4?w=700"
+             alt="12 by 8 photo frame example">
+        <span class="dimension">12 × 8 INCH</span>
+      </div>
+      <div class="frame-info">
+        <h3>12 × 8 Inch Frame</h3>
+        <p>Great for family pictures and special moments.</p>
+        <div class="price">₹550</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%2012%20x%208%20inch%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
+
+    <article class="frame-card featured">
+      <div class="frame-image size-portrait">
+        <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=700"
+             alt="12 by 15 photo frame example">
+        <span class="dimension">12 × 15 INCH</span>
+      </div>
+      <div class="frame-info">
+        <span class="popular">LARGE SIZE</span>
+        <h3>12 × 15 Inch Frame</h3>
+        <p>Make your favourite memories stand out.</p>
+        <div class="price">₹1,000</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%2012%20x%2015%20inch%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
+
+    <article class="frame-card featured">
+      <div class="frame-image size-portrait">
+        <img src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?w=700"
+             alt="12 by 18 photo frame example">
+        <span class="dimension">12 × 18 INCH</span>
+      </div>
+      <div class="frame-info">
+        <span class="popular">EXTRA LARGE</span>
+        <h3>12 × 18 Inch Frame</h3>
+        <p>Beautiful large frames for your walls.</p>
+        <div class="price">₹1,100</div>
+        <a href="https://wa.me/916369061301?text=I%20want%20to%20order%2012%20x%2018%20inch%20frame"
+           class="order-link" target="_blank">ORDER NOW ↗</a>
+      </div>
+    </article>
+
   </div>
+
+  <p class="custom-note">✨ CUSTOM PHOTO FRAME DESIGNS ALSO AVAILABLE</p>
 </section>
 
-<!-- MINI GAME -->
-<section class="game-section" id="game">
-
-  <div class="section-heading">
-    <span>ENTERTAINMENT ZONE</span>
-    <h2>🎮 Catch The Frame!</h2>
-    <p>Catch as many photo frames as possible in 20 seconds.</p>
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1577083288073-40892c0860a4?w=900"
+         alt="Decorative photo frame collection">
   </div>
-
-  <div class="game-box">
-    <div class="game-stats">
-      <span>Score: <b id="score">0</b></span>
-      <span>Time: <b id="timer">20</b>s</span>
-    </div>
-
-    <div class="game-area" id="gameArea">
-      <button id="target" class="target">🖼️</button>
-      <p id="gameMessage">Ready to play?</p>
-    </div>
-
-    <button class="gold-btn" id="startGame">START GAME</button>
+  <div class="about-content">
+    <span>ABOUT OUR SHOP</span>
+    <h2>Your Memories Deserve A Beautiful Frame.</h2>
+    <p>
+      At SM DESIGN WORK, we help you preserve your special moments
+      with beautiful photo frames and quality printing.
+      Choose your favourite frame size and contact us to place your order.
+    </p>
+    <a href="#contact" class="main-btn">CONTACT US</a>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
-
-  <div class="section-heading">
-    <span>CONTACT US</span>
+  <div class="section-title">
+    <span>GET IN TOUCH</span>
     <h2>SM DESIGN WORK</h2>
-    <p>Capture Your Memories Forever...</p>
+    <p>Let's Frame Your Memories Together.</p>
   </div>
 
   <div class="contact-card">
-    <h3>📞 Contact Numbers</h3>
+    <h3>Contact Numbers</h3>
+    <a href="tel:6369061301">📞 6369061301</a>
+    <a href="tel:7639316162">📞 7639316162</a>
 
-    <a href="tel:6369061301">6369061301</a>
-    <a href="tel:7639316162">7639316162</a>
-
-    <a class="gold-btn whatsapp"
-       href="https://wa.me/916369061301"
-       target="_blank">
+    <a href="https://wa.me/916369061301"
+       target="_blank" class="main-btn whatsapp">
        CHAT ON WHATSAPP
     </a>
   </div>
-
 </section>
+
+</main>
 
 <footer>
   <h2>SM DESIGN WORK</h2>
@@ -228,6 +227,5 @@
   <p>© 2026 SM DESIGN WORK. All Rights Reserved.</p>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
