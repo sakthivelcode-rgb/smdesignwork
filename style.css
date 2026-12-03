@@ -484,3 +484,18 @@ footer p {
     padding: 25px 15px;
   }
 }
+
+.email-btn {
+  display: block;
+  margin-top: 12px;
+  background: #17365d;
+}
+
+.email-btn:hover {
+  background: #c99416;
+}
+
+.contact-card > a:not(.main-btn) {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
