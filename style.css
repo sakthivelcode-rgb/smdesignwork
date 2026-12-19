@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 :root {
@@ -15,6 +14,8 @@
   --serif: 'Playfair Display', serif;
   --sans: 'DM Sans', sans-serif;
 }
+
+/* GLOBAL */
 
 * {
   margin: 0;
@@ -86,7 +87,9 @@ h1 em {
 }
 
 
-/* NAVIGATION */
+/* =====================================
+   NAVIGATION
+===================================== */
 
 .header {
   position: sticky;
@@ -183,7 +186,116 @@ h1 em {
 }
 
 
-/* HERO */
+/* =====================================
+   TOP ADVERTISEMENT VIDEO
+===================================== */
+
+.advertisement-video {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  min-height: 480px;
+  overflow: hidden;
+  background: #080b0a;
+  isolation: isolate;
+}
+
+.ad-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.ad-video-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.82) 0%,
+      rgba(0, 0, 0, 0.48) 50%,
+      rgba(0, 0, 0, 0.16) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.65),
+      transparent 35%
+    );
+  z-index: -1;
+  pointer-events: none;
+}
+
+.ad-video-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1250px;
+  margin: auto;
+  padding: 170px 35px 100px;
+  color: white;
+}
+
+.ad-kicker {
+  display: inline-block;
+  color: var(--gold-light);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.ad-video-content h1 {
+  font-family: var(--serif);
+  font-size: clamp(48px, 7vw, 90px);
+  line-height: 1.08;
+  font-weight: 500;
+  margin: 0 0 25px;
+  color: white;
+}
+
+.ad-video-content h1 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.ad-video-content p {
+  max-width: 550px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.ad-video-content .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.ad-video-bottom {
+  position: absolute;
+  z-index: 2;
+  bottom: 25px;
+  left: 0;
+  width: 100%;
+  padding: 0 5%;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
 
 .hero {
   min-height: 690px;
@@ -193,7 +305,12 @@ h1 em {
   overflow: hidden;
   color: white;
   background:
-    linear-gradient(90deg, rgba(4, 24, 19, 0.96) 0%, rgba(4, 24, 19, 0.84) 48%, rgba(4, 24, 19, 0.32) 100%),
+    linear-gradient(
+      90deg,
+      rgba(4, 24, 19, 0.96) 0%,
+      rgba(4, 24, 19, 0.84) 48%,
+      rgba(4, 24, 19, 0.32) 100%
+    ),
     url("https://images.pexels.com/photos/13984948/pexels-photo-13984948.jpeg?auto=compress&cs=tinysrgb&w=1800")
     center 45% / cover no-repeat;
 }
@@ -202,8 +319,16 @@ h1 em {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 75% 45%, rgba(201, 169, 110, 0.12), transparent 35%),
-    linear-gradient(0deg, rgba(4, 24, 19, 0.55), transparent 45%);
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(201, 169, 110, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(4, 24, 19, 0.55),
+      transparent 45%
+    );
   pointer-events: none;
 }
 
@@ -318,7 +443,9 @@ h1 em {
 }
 
 
-/* INTRODUCTION */
+/* =====================================
+   INTRODUCTION
+===================================== */
 
 .intro-section {
   background: var(--cream);
@@ -414,7 +541,9 @@ h1 em {
 }
 
 
-/* COLLECTIONS */
+/* =====================================
+   COLLECTIONS
+===================================== */
 
 .collections-section {
   background: #eae8df;
@@ -472,7 +601,11 @@ h1 em {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, rgba(3, 20, 15, 0.9), rgba(3, 20, 15, 0.05) 75%);
+  background: linear-gradient(
+    0deg,
+    rgba(3, 20, 15, 0.9),
+    rgba(3, 20, 15, 0.05) 75%
+  );
 }
 
 .collection-overlay {
@@ -502,7 +635,9 @@ h1 em {
 }
 
 
-/* PRODUCTS */
+/* =====================================
+   PRODUCTS
+===================================== */
 
 .products-section {
   background: var(--green-dark);
@@ -637,7 +772,9 @@ h1 em {
 }
 
 
-/* FEATURES */
+/* =====================================
+   FEATURES
+===================================== */
 
 .features-section {
   background: var(--cream);
@@ -694,7 +831,9 @@ h1 em {
 }
 
 
-/* LEADERSHIP */
+/* =====================================
+   LEADERSHIP
+===================================== */
 
 .leadership-section {
   background: #eae8df;
@@ -779,7 +918,9 @@ h1 em {
 }
 
 
-/* CTA */
+/* =====================================
+   CTA
+===================================== */
 
 .cta-section {
   position: relative;
@@ -797,7 +938,11 @@ h1 em {
 .cta-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(4, 29, 23, 0.96), rgba(8, 52, 41, 0.86));
+  background: linear-gradient(
+    135deg,
+    rgba(4, 29, 23, 0.96),
+    rgba(8, 52, 41, 0.86)
+  );
 }
 
 .cta-content {
@@ -821,7 +966,9 @@ h1 em {
 }
 
 
-/* CONTACT */
+/* =====================================
+   CONTACT
+===================================== */
 
 .contact-section {
   background: var(--cream);
@@ -882,8 +1029,16 @@ h1 em {
   padding: 55px 45px;
   color: white;
   background:
-    radial-gradient(circle at 100% 0%, rgba(201, 169, 110, 0.18), transparent 40%),
-    linear-gradient(145deg, var(--green-light), var(--green-dark));
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(201, 169, 110, 0.18),
+      transparent 40%
+    ),
+    linear-gradient(
+      145deg,
+      var(--green-light),
+      var(--green-dark)
+    );
   border: 1px solid var(--gold);
   box-shadow: 18px 18px 0 rgba(201, 169, 110, 0.15);
 }
@@ -909,7 +1064,9 @@ h1 em {
 }
 
 
-/* FOOTER */
+/* =====================================
+   FOOTER
+===================================== */
 
 .footer {
   color: white;
@@ -970,7 +1127,9 @@ h1 em {
 }
 
 
-/* FLOATING WHATSAPP */
+/* =====================================
+   FLOATING WHATSAPP
+===================================== */
 
 .whatsapp-float {
   position: fixed;
@@ -997,9 +1156,12 @@ h1 em {
 }
 
 
-/* RESPONSIVE TABLET */
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
 
 @media (max-width: 1050px) {
+
   .nav-links {
     gap: 15px;
   }
@@ -1019,9 +1181,12 @@ h1 em {
 }
 
 
-/* MOBILE NAVIGATION */
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
 
 @media (max-width: 850px) {
+
   .navbar {
     min-height: 75px;
   }
@@ -1092,9 +1257,12 @@ h1 em {
 }
 
 
-/* SMALL TABLET AND MOBILE */
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
 
 @media (max-width: 650px) {
+
   .section-space {
     padding: 75px 0;
   }
@@ -1116,6 +1284,56 @@ h1 em {
     font-size: 7px;
     letter-spacing: 1px;
   }
+
+  /* Advertisement video */
+
+  .advertisement-video {
+    height: 520px;
+    min-height: 450px;
+  }
+
+  .ad-video {
+    object-position: center;
+  }
+
+  .ad-video-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.76),
+        rgba(0, 0, 0, 0.30)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.65),
+        transparent
+      );
+  }
+
+  .ad-video-content {
+    padding: 135px 25px 90px;
+  }
+
+  .ad-video-content h1 {
+    font-size: 48px;
+  }
+
+  .ad-video-content p {
+    font-size: 13px;
+  }
+
+  .ad-kicker {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .ad-video-bottom {
+    bottom: 18px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  /* Hero */
 
   .hero {
     min-height: 650px;
@@ -1160,6 +1378,8 @@ h1 em {
     font-size: 9px;
   }
 
+  /* Introduction */
+
   .intro-grid {
     gap: 55px;
   }
@@ -1179,6 +1399,8 @@ h1 em {
     min-width: 190px;
   }
 
+  /* Collections */
+
   .section-heading {
     flex-direction: column;
     align-items: flex-start;
@@ -1197,6 +1419,8 @@ h1 em {
   .collection-large {
     grid-row: auto;
   }
+
+  /* Products */
 
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1234,6 +1458,8 @@ h1 em {
     font-size: 8px;
   }
 
+  /* Features */
+
   .features-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1260,6 +1486,8 @@ h1 em {
     font-size: 11px;
   }
 
+  /* Leadership */
+
   .leadership-grid {
     grid-template-columns: 1fr;
     gap: 25px;
@@ -1270,6 +1498,8 @@ h1 em {
     height: 350px;
   }
 
+  /* CTA */
+
   .cta-section {
     min-height: 430px;
   }
@@ -1278,6 +1508,8 @@ h1 em {
     font-size: 42px;
   }
 
+  /* Contact */
+
   .contact-card {
     padding: 40px 28px;
   }
@@ -1285,6 +1517,8 @@ h1 em {
   .contact-card h3 {
     font-size: 31px;
   }
+
+  /* Footer */
 
   .footer-main {
     grid-template-columns: 1fr 1fr;
@@ -1302,6 +1536,8 @@ h1 em {
     gap: 10px;
   }
 
+  /* WhatsApp */
+
   .whatsapp-float {
     right: 15px;
     bottom: 15px;
@@ -1310,9 +1546,21 @@ h1 em {
 }
 
 
-/* VERY SMALL MOBILE */
+/* =====================================
+   VERY SMALL MOBILE
+===================================== */
 
 @media (max-width: 380px) {
+
+  .ad-video-content h1 {
+    font-size: 39px;
+  }
+
+  .ad-video-bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+
   .product-grid {
     grid-template-columns: 1fr;
   }
@@ -1338,4 +1586,24 @@ h1 em {
   .feature-item:last-child {
     border-bottom: 0;
   }
+}
+
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
 }
