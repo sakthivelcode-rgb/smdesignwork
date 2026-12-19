@@ -18,6 +18,46 @@
 
 <body>
 
+  <!-- ADVERTISEMENT UPLOAD SECTION -->
+  <section class="advertisement-section" id="advertisement">
+
+    <div class="advertisement-container">
+
+      <div class="advertisement-heading">
+        <span>SM DESIGN WORK</span>
+        <p>ADVERTISEMENT SPACE</p>
+      </div>
+
+      <label for="adUpload" class="ad-upload-box">
+
+        <img id="adPreview" src="" alt="Advertisement Image" style="display:none;">
+
+        <div class="ad-placeholder" id="adPlaceholder">
+          <span class="ad-upload-icon">+</span>
+          <h3>UPLOAD YOUR ADVERTISEMENT</h3>
+          <p>Click here to select your advertisement image</p>
+          <small>JPG · PNG · WEBP</small>
+        </div>
+
+      </label>
+
+      <input
+        type="file"
+        id="adUpload"
+        accept="image/jpeg,image/png,image/webp"
+        hidden
+      >
+
+      <div class="ad-controls" id="adControls" style="display:none;">
+        <button type="button" id="changeAd">Change Image</button>
+        <button type="button" id="removeAd">Remove Image</button>
+      </div>
+
+    </div>
+
+  </section>
+
+
   <!-- NAVIGATION -->
   <header class="header">
     <nav class="navbar container">
@@ -154,10 +194,7 @@
         <div class="collection-grid">
 
           <a href="#prices" class="collection-card collection-large">
-            <img
-              src="https://images.pexels.com/photos/30458558/pexels-photo-30458558.jpeg?auto=compress&cs=tinysrgb&w=1000"
-              alt="Family photo frame collection"
-            >
+            <img src="https://images.pexels.com/photos/30458558/pexels-photo-30458558.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Family photo frame collection">
             <div class="collection-overlay">
               <span>01</span>
               <h3>Family Memories</h3>
@@ -166,10 +203,7 @@
           </a>
 
           <a href="#prices" class="collection-card">
-            <img
-              src="https://images.pexels.com/photos/29914734/pexels-photo-29914734.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Wedding photo frame collection"
-            >
+            <img src="https://images.pexels.com/photos/29914734/pexels-photo-29914734.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wedding photo frame collection">
             <div class="collection-overlay">
               <span>02</span>
               <h3>Wedding Moments</h3>
@@ -178,10 +212,7 @@
           </a>
 
           <a href="#prices" class="collection-card">
-            <img
-              src="https://images.pexels.com/photos/13984948/pexels-photo-13984948.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Personalised photo frame collection"
-            >
+            <img src="https://images.pexels.com/photos/13984948/pexels-photo-13984948.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Personalised photo frame collection">
             <div class="collection-overlay">
               <span>03</span>
               <h3>Personalised Frames</h3>
@@ -439,6 +470,55 @@
   >
     WhatsApp
   </a>
+
+
+  <!-- ADVERTISEMENT IMAGE UPLOAD SCRIPT -->
+  <script>
+    const adUpload = document.getElementById("adUpload");
+    const adPreview = document.getElementById("adPreview");
+    const adPlaceholder = document.getElementById("adPlaceholder");
+    const adControls = document.getElementById("adControls");
+
+    document.querySelector(".ad-upload-box").addEventListener("click", function(event) {
+      if (adPreview.style.display === "block") {
+        event.preventDefault();
+      }
+    });
+
+    adUpload.addEventListener("change", function(event) {
+      const file = event.target.files[0];
+
+      if (!file) return;
+
+      if (!file.type.startsWith("image/")) {
+        alert("Please select a valid image.");
+        return;
+      }
+
+      const reader = new FileReader();
+
+      reader.onload = function(e) {
+        adPreview.src = e.target.result;
+        adPreview.style.display = "block";
+        adPlaceholder.style.display = "none";
+        adControls.style.display = "flex";
+      };
+
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById("changeAd").addEventListener("click", function() {
+      adUpload.click();
+    });
+
+    document.getElementById("removeAd").addEventListener("click", function() {
+      adPreview.src = "";
+      adPreview.style.display = "none";
+      adPlaceholder.style.display = "block";
+      adControls.style.display = "none";
+      adUpload.value = "";
+    });
+  </script>
 
 
   <!-- PRODUCT GENERATION -->
